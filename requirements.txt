@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+torch
+torchvision
+transformers
+numpy
+pandas
+matplotlib
+google-generativeai
+Pillow
+psycopg2-binary
+python-dotenv
